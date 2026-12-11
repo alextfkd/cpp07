@@ -6,7 +6,7 @@
 /*   By: tkatsuma <tkatsuma@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 06:11:53 by tkatsuma          #+#    #+#             */
-/*   Updated: 2026/12/11 06:18:53 by tkatsuma         ###   ########.fr       */
+/*   Updated: 2026/12/11 06:23:14 by tkatsuma         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 #include <iostream>
 
 template <typename T>
-void swap(T a, T b) {
+void swap(T &a, T &b) {
     T tmp = a;
     a = b;
     b = tmp;
