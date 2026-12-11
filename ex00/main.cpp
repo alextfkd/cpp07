@@ -6,11 +6,12 @@
 /*   By: tkatsuma <tkatsuma@student.42tokyo.jp>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 06:00:08 by tkatsuma          #+#    #+#             */
-/*   Updated: 2026/12/11 06:01:58 by tkatsuma         ###   ########.fr       */
+/*   Updated: 2026/12/11 06:18:09 by tkatsuma         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <iostream>
+#include "Functions.hpp"
 
 int main(void) {
     int a = 2;
