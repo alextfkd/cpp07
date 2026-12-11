@@ -17,15 +17,15 @@
 
 template <typename T, typename U>
 void iter(T *array, const size_t len, U f) {
-    for (size_t i = 0; i < len; i++) {
-        f(array[i]);
-    }
-    return;
+  for (size_t i = 0; i < len; i++) {
+    f(array[i]);
+  }
+  return;
 }
 
 template <typename T>
 void increment(T &n) {
-    ++n;
+  ++n;
 }
 
 template <typename T>
@@ -40,6 +40,4 @@ void swap_pair(T (&pair)[2]) {
   swap(pair[0], pair[1]);
 }
 
-
 #endif
-
