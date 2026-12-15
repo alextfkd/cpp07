@@ -1,8 +1,8 @@
-NAME = ex00
+NAME = ex02
 
 CXX = c++ -g
 
-SRCS = main.cpp Animal.cpp Cat.cpp Dog.cpp WrongAnimal.cpp WrongCat.cpp
+SRCS = main.cpp 
 
 OBJS = $(addprefix ./, $(SRCS:.cpp=.o))
 
@@ -17,7 +17,7 @@ $(NAME): $(OBJS)
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 cppformat:
-	clang-format -i $(SRCS) *.hpp
+	clang-format -i $(SRCS) *.hpp *.tpp
 
 cpplint:
 	clang-tidy --config-file=.clang-tidy --warnings-as-errors=* --quiet $(SRCS) *.hpp -- -Wall -Wextra -Werror -std=c++98
