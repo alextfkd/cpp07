@@ -11,8 +11,14 @@
 /* ************************************************************************** */
 
 #include <iostream>
+#include <string>
 
 #include "iter.hpp"
+
+template <typename T>
+void print(const T &x) {
+  std::cout << x << " ";
+}
 
 int print_array(int *array, size_t size) {
   std::cout << "array: ";
@@ -44,6 +50,23 @@ int main(void) {
   print_2d_array(array2, size2);
   iter(array2, size2, swap_pair<int>);
   print_2d_array(array2, size2);
+
+  std::cout << "function: print (const reference)" << std::endl;
+  std::cout << "non-const int array: ";
+  iter(array, size, print<int>);
+  std::cout << std::endl;
+
+  int const    const_array[] = {7, 8, 9};
+  size_t const const_size    = sizeof(const_array) / sizeof(const_array[0]);
+  std::cout << "const int array: ";
+  iter(const_array, const_size, print<int>);
+  std::cout << std::endl;
+
+  std::string const words[] = {"hello", "iter"};
+  size_t const      words_size = sizeof(words) / sizeof(words[0]);
+  std::cout << "const string array: ";
+  iter(words, words_size, print<std::string>);
+  std::cout << std::endl;
   return 0;
 }
 //#18*14=
