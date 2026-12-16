@@ -64,7 +64,7 @@ static void test_assignment() {
   original[1] = 2;
   original[2] = 3;
   Array<int> assigned(5);
-  assigned = original;
+  assigned    = original;
   original[0] = 99;
   print_array("original", original);
   print_array("assigned", assigned);
