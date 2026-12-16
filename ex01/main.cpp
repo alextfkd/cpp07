@@ -62,7 +62,7 @@ int main(void) {
   iter(const_array, const_size, print<int>);
   std::cout << std::endl;
 
-  std::string const words[] = {"hello", "iter"};
+  std::string const words[]    = {"hello", "iter"};
   size_t const      words_size = sizeof(words) / sizeof(words[0]);
   std::cout << "const string array: ";
   iter(words, words_size, print<std::string>);
