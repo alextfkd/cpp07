@@ -68,7 +68,8 @@ static void test_assignment() {
   original[0] = 99;
   print_array("original", original);
   print_array("assigned", assigned);
-  assigned = assigned;
+  Array<int> &same = assigned;
+  assigned         = same;
   print_array("self-assigned", assigned);
 }
 
